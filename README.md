@@ -16,7 +16,7 @@ kriz = {
     "name": "Kriz",
     "role": "Student Developer",
     "focus": ["Python", "Web apps", "Android"],
-    "currently_building": ["Sift", "Print shop order system"],
+    "motto": ["fake it till you make it"],
 }
 ```
 
