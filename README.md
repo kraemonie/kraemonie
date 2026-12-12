@@ -26,12 +26,6 @@
 | **Pivot** | Offline Android app for matrix rank and linear independence: exact arithmetic, row operations, camera scanning and practice quizzes. | Java, Android | [Code](https://github.com/kraemonie/pivot) |
 | **Sift** | Offline Android studio for image and audio SVD and low-rank approximation. | JavaScript, Android | [Code](https://github.com/kraemonie/sift) |
 
-## Other work
-
-- [TestMate](https://github.com/kraemonie/TestMate) · [live](https://test-mate-ten.vercel.app)
-- [krein-sched](https://github.com/kraemonie/krein-sched) · [live](https://krein-sched.vercel.app)
-- [Python Console Grade Checker](https://github.com/kraemonie/Python_Console-Grade-Checker): manage students, subjects and grades from the console.
-
 ---
 
 <p align="center"><i>"Fake it till you make it."</i></p>
